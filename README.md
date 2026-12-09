@@ -26,5 +26,3 @@ git branch -M main
 git remote add origin YOUR_GITHUB_REPOSITORY_URL
 git push -u origin main
 ```
-
-Keep `.env` private. Only `.env.example` belongs in the repository.
