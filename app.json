@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Field Notes",
+    "slug": "field-notes-discoveries",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "fieldnotes",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      ["expo-image-picker", {"cameraPermission": "Field Notes uses your camera to photograph discoveries.", "photosPermission": "Choose a photo for a discovery.", "microphonePermission": false}],
+      ["expo-location", {"locationWhenInUsePermission": "Field Notes saves the location where you found something."}]
+    ],
+    "experiments": {"typedRoutes": true}
+  }
+}
